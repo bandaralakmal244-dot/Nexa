@@ -22,5 +22,5 @@ function menuText(c) {
       list.map((x) => `${config.prefix}${x.name} — ${x.desc}`).join('\n') +
       '\n';
   }
-  return (out + '\n🛠️ Created by *ZYKI* · zyki.site').trim();
+  return (out + '\n🛠️ Created by *DILINA THARUKA* · nexa-production-b7bce75f.up.railway.app').trim();
 }
