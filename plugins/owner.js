@@ -6,6 +6,6 @@ export default {
   desc: 'Bot owner info',
   run: (c) =>
     c.reply(
-      `👑 *Owner:* ${config.ownerName}\n🤖 *Bot:* ${config.botName}\n\n🛠️ Created by *ZYKI*\n🌐 zyki.site · @zykiofc`,
+      `👑 *Owner:* ${config.ownerName}\n🤖 *Bot:* ${config.botName}\n\n🛠️ Created by *DILINA THARUKA*`,
     ),
 };
